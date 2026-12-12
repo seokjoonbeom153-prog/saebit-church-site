@@ -1,5 +1,7 @@
-const CACHE = "saebit-church-20261206-week18";
+const CACHE = "saebit-church-20261213-week19";
 const ASSETS = [
+  "./bulletins/2026-12-13.html",
+  "./bible-reading/new-testament-week19.html",
   "./bulletins/2026-12-06.html",
   "./bible-reading/new-testament-week18.html",
   "./assets/bulletin-2026-12-06-p1.jpg",
