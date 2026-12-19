@@ -32,6 +32,7 @@ const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
+  "./theme.css",
   "./manifest.webmanifest",
   "./app-icon.svg",
   "./bulletins/index.html",

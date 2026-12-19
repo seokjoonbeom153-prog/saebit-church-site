@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
-    <meta name="theme-color" content="#16324F" />
+    <meta name="theme-color" content="#2D5BFF" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -24,8 +24,7 @@
     <header class="site-header">
       <div class="wrap nav">
         <a class="brand" href="#home" aria-label="새빛교회 홈"
-          ><span class="brand-mark">✝</span
-          ><span
+          ><span class="brand-mark" aria-hidden="true"></span><span
             ><strong>새빛교회</strong><small>기독교대한감리회</small></span
           ></a
         ><button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false">
@@ -45,23 +44,26 @@
       <section class="hero">
         <div class="wrap hero-inner">
           <p class="eyebrow">기독교대한감리회 새빛교회</p>
-          <h1>세상에 새빛을 비추는 교회</h1>
+          <h1>세상에<br />새빛을 비추는<br />교회</h1>
           <p>
             새빛교회를 방문해 주신 여러분을 환영합니다.<br />말씀 안에서 새 힘을
             얻고 믿음의 길을 함께 걷습니다.
           </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#worship">예배안내</a
+            ><a class="btn ghost" href="#location">오시는 길</a>
+          </div>
         </div>
       </section>
       <section class="mobile-quick wrap" aria-label="빠른 메뉴">
-        <a href="bulletins/index.html"><span>📰</span><strong>주보</strong></a
+        <a href="bulletins/index.html"><span class="ico"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><strong>주보</strong></a
         ><a href="bible-reading/index.html"
-          ><span>📖</span><strong>성경통독</strong></a
-        ><a href="#worship"><span>⛪</span><strong>예배안내</strong></a
-        ><a href="#location"><span>📍</span><strong>오시는 길</strong></a>
+          ><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5c3-1.5 6-1.5 8 .5 2-2 5-2 8-.5v14c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5z"/><path d="M12 5.5V19.5"/></svg></span><strong>성경통독</strong></a
+        ><a href="#worship"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><strong>예배안내</strong></a
+        ><a href="#location"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><strong>오시는 길</strong></a>
       </section>
       <section id="about" class="section">
         <div class="wrap">
-          <p class="section-kicker">ABOUT US</p>
           <h2>말씀의 빛을 따라 함께 걷습니다</h2>
           <p class="lead">
             새빛교회는 예수 그리스도의 복음을 중심에 두고 예배하는
@@ -75,7 +77,6 @@
       </section>
       <section id="worship" class="section alt">
         <div class="wrap">
-          <p class="section-kicker">WORSHIP</p>
           <h2>예배 안내</h2><p class="lead">12월 20일은 대림절 넷째 주일입니다. 오후 1시 30분에는 성경통독 학교로 모입니다.</p>
           <div class="worship-grid">
             <article>
@@ -97,13 +98,12 @@
         <div class="wrap">
           <h2>교회 소식</h2>
           <div class="simple-card">
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px"><article><h3>성탄감사예배</h3><p>12월 25일(금) 오전 11시</p><a href="assets/20261220-christmas.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-christmas.webp" alt="성탄감사예배 포스터 크게 보기"></a></article><article><h3>송구영신예배</h3><p>12월 31일(목) 오후 10시</p><a href="assets/20261220-watchnight.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-watchnight.webp" alt="송구영신예배 포스터 크게 보기"></a></article><article><h3>신년 축복 새벽기도회</h3><p>2027년 1월 3일(주일)–5일(화)</p><a href="assets/20261220-newyear.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-newyear.webp" alt="신년 축복 새벽기도회 포스터 크게 보기"></a></article></div><p>당회 및 구역회 · 12월 27일(주일) 낮 예배 후</p>
+            <div class="poster-row"><article><h3>성탄감사예배</h3><p>12월 25일(금) 오전 11시</p><a href="assets/20261220-christmas.webp"><img loading="lazy" src="assets/20261220-christmas.webp" alt="성탄감사예배 포스터 크게 보기"></a></article><article><h3>송구영신예배</h3><p>12월 31일(목) 오후 10시</p><a href="assets/20261220-watchnight.webp"><img loading="lazy" src="assets/20261220-watchnight.webp" alt="송구영신예배 포스터 크게 보기"></a></article><article><h3>신년 축복 새벽기도회</h3><p>2027년 1월 3일(주일)–5일(화)</p><a href="assets/20261220-newyear.webp"><img loading="lazy" src="assets/20261220-newyear.webp" alt="신년 축복 새벽기도회 포스터 크게 보기"></a></article></div><p class="news-note">당회 및 구역회 · 12월 27일(주일) 낮 예배 후</p>
           </div>
         </div>
       </section>
       <section id="bulletin" class="section bulletin-section">
         <div class="wrap">
-          <p class="section-kicker">WEEKLY BULLETIN</p>
           <h2>주보</h2>
           <p class="lead compact">
             매주 새로운 주보와 교회 소식을 확인하실 수 있습니다.
@@ -117,7 +117,6 @@
             </div>
             <a
               class="btn"
-              style="background: #fff; color: #16324f"
               href="bulletins/2026-12-20.html"
               >주보 보기</a
             >
@@ -126,7 +125,6 @@
       </section>
       <section id="bible-reading" class="section alt">
         <div class="wrap">
-          <p class="section-kicker">BIBLE READING</p>
           <h2>성경통독</h2>
           <p class="lead">
             매주 통독 범위와 핵심 주제, 장별 통독 포인트, 묵상 질문을 모바일에서
@@ -145,7 +143,6 @@
       </section>
       <section id="family-prayers" class="section">
         <div class="wrap">
-          <p class="section-kicker">FAMILY PRAYER</p>
           <h2>가정기도문</h2>
           <p class="lead">
             가정을 말씀과 기도로 세우는 데 사용할 수 있는 기도문 자료입니다.
@@ -164,7 +161,6 @@
       </section>
       <section id="sermon" class="section">
         <div class="wrap">
-          <p class="section-kicker">SERMON</p>
           <h2>설교</h2>
           <p class="lead">예배 가운데 선포된 말씀을 영상으로 다시 만납니다.</p>
           <div class="sermon-grid">
@@ -267,7 +263,6 @@
       </section>
       <section id="location" class="section alt">
         <div class="wrap">
-          <p class="section-kicker">LOCATION</p>
           <h2>오시는 길</h2>
           <div class="location-card">
             <strong>기독교대한감리회 새빛교회</strong>
@@ -284,11 +279,11 @@
       </section>
     </main>
     <nav class="mobile-bottom-nav" aria-label="모바일 하단 메뉴">
-      <a href="#home"><span>⌂</span><small>홈</small></a
-      ><a href="bulletins/index.html"><span>▤</span><small>주보</small></a
-      ><a href="bible-reading/index.html"><span>▥</span><small>통독</small></a
-      ><a href="#worship"><span>✝</span><small>예배</small></a
-      ><a href="#location"><span>⌖</span><small>오시는 길</small></a>
+      <a href="#home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><small>홈</small></a
+      ><a href="bulletins/index.html"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><small>주보</small></a
+      ><a href="bible-reading/index.html"><svg viewBox="0 0 24 24"><path d="M4 5c3-1.5 6-1.5 8 .5 2-2 5-2 8-.5v14c-3-1.5-6-1.5-8 .5-2-2-5-2-8-.5z"/><path d="M12 5.5V19.5"/></svg><small>통독</small></a
+      ><a href="#worship"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><small>예배</small></a
+      ><a href="#location"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><small>오시는 길</small></a>
     </nav>
     <footer>
       <div class="wrap">

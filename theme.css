@@ -1,0 +1,207 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+
+/* 새빛교회 공통 테마: 각 페이지의 기존 스타일 위에 색, 글꼴, 모서리만 덧입힙니다. */
+html[data-theme] {
+  --cobalt: #2d5bff;
+  --cobalt-deep: #1f43d6;
+  --sun: #ffc933;
+  --paper: #f7f9ff;
+  --n: #0f1f3d;
+  --navy: #0f1f3d;
+  --i: #0f1f3d;
+  --ink: #0f1f3d;
+  --text: #0f1f3d;
+  --m: #55627f;
+  --muted: #55627f;
+  --l: #dce4f7;
+  --line: #dce4f7;
+  --s: #eaf0ff;
+  --soft: #eaf0ff;
+  --cream: #eaf0ff;
+  --g: #ffc933;
+  --gold: #ffc933;
+  --accent: #2d5bff;
+  --blue: #1f43d6;
+  --bg: #f7f9ff;
+  --shadow: none;
+}
+html[data-theme] body {
+  font-family: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+html[data-theme] :focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 3px;
+}
+html[data-theme] h1,
+html[data-theme] h2 {
+  letter-spacing: -0.035em;
+  font-weight: 900;
+}
+
+/* cards */
+html[data-theme] .card,
+html[data-theme] .panel,
+html[data-theme] .chapter,
+html[data-theme] .message,
+html[data-theme] .week,
+html[data-theme] .bulletin-card {
+  border: 1.5px solid var(--line);
+  border-radius: 22px;
+  box-shadow: none;
+}
+html[data-theme] .card h2 {
+  color: var(--ink);
+}
+
+/* buttons and tags */
+html[data-theme] .btn {
+  border-radius: 999px;
+  font-weight: 800;
+}
+html[data-theme] .btn.primary,
+html[data-theme] .primary {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #fff;
+}
+html[data-theme] .btn.light {
+  background: var(--s);
+  color: var(--ink);
+}
+html[data-theme] .badge {
+  background: var(--sun);
+  color: var(--ink);
+}
+html[data-theme] .pill {
+  background: var(--s);
+  color: var(--cobalt-deep);
+}
+html[data-theme] .notice {
+  background: var(--s);
+}
+html[data-theme] .memory {
+  border-left-color: var(--sun);
+  background: #fff;
+}
+
+/* header bar */
+html[data-theme] .top {
+  border-color: var(--line);
+}
+html[data-theme] .brand {
+  color: var(--ink);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+html[data-theme] .home,
+html[data-theme] .nav a {
+  color: var(--cobalt-deep);
+}
+
+/* 주보 상세 */
+html[data-theme="detail"] .top {
+  background: var(--cobalt);
+}
+html[data-theme="detail"] .top,
+html[data-theme="detail"] .top a {
+  color: #fff;
+}
+html[data-theme="detail"] .hero {
+  border-bottom: 0;
+  background: #fff;
+}
+html[data-theme="detail"] .eyebrow {
+  color: var(--cobalt);
+}
+html[data-theme="detail"] .sermon {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+html[data-theme="detail"] .sermon h2 {
+  color: #fff;
+}
+html[data-theme="detail"] .sermon strong {
+  color: var(--sun);
+}
+html[data-theme="detail"] .schedule th {
+  background: var(--s);
+}
+
+/* 성경통독 주차 */
+html[data-theme="reading"] header {
+  background: rgba(247, 249, 255, 0.94);
+}
+html[data-theme="reading"] .hero {
+  border-top: 8px solid var(--sun);
+  border-radius: 24px;
+}
+html[data-theme="reading"] .nav a {
+  background: #fff;
+  border-color: var(--line);
+}
+
+/* 목록 페이지: 주보, 성경통독, 설교, 가정기도문 */
+html[data-theme="board"] .top {
+  background: #fff;
+}
+html[data-theme="board"] .hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--cobalt);
+  color: #fff;
+  isolation: isolate;
+}
+html[data-theme="board"] .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 150px;
+  aspect-ratio: 1;
+  right: -44px;
+  bottom: -108px;
+  border-radius: 50%;
+  background: var(--sun);
+}
+html[data-theme="board"] .hero p,
+html[data-theme="board"] .hero .sub {
+  color: rgba(255, 255, 255, 0.9);
+}
+html[data-theme="board"] .eyebrow,
+html[data-theme="board"] .kicker {
+  color: var(--sun);
+  letter-spacing: 0;
+  font-size: 14px;
+}
+html[data-theme="board"] .btn {
+  background: var(--cobalt);
+  color: #fff;
+}
+html[data-theme="board"] .btn.light {
+  background: var(--s);
+  color: var(--ink);
+}
+html[data-theme="board"] .foot,
+html[data-theme="board"] footer {
+  background: var(--ink);
+}
+html[data-theme="board"] .thumb,
+html[data-theme="board"] .card img {
+  border-radius: 14px;
+}
+html[data-theme="board"] .mark {
+  background: var(--sun);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme] * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+  }
+}
