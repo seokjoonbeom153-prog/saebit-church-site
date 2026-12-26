@@ -31,7 +31,7 @@ function render(){stats();let h=location.hash.slice(1),i=Number(h);let open=h!==
 $('detail').hidden=!open;$('overview').hidden=open;
 if(!open){$('grid').innerHTML=data.map((_,i)=>cal(i+1)).join('');return}
 anchor=all[i].m;let a=week(i),b=Math.min(a+6,364),l=Math.max(0,a);
-let s='<button id="back">← 월별 체크표</button><div class="bar"><button data-day="'+(a-1)+'" '+(a<=0?'disabled':'')+'>이전</button><h2>'+date(l)+' – '+date(b)+'</h2><button data-day="'+(b+1)+'" '+(b===364?'disabled':'')+'>다음</button></div><p class="note">앞의 두 본문은 가족과 함께, 뒤의 두 본문은 개인이 읽습니다.</p>';
+let s='<button id="back">← 월별 체크표</button><div class="bar"><button data-day="'+(a-1)+'" '+(a<=0?'disabled':'')+'>이전</button><h2>'+date(l)+' – '+date(b)+'</h2><button data-day="'+(b+1)+'" '+(b===364?'disabled':'')+'>다음</button></div>';
 for(let j=l;j<=b;j++){let on=seen.has(j);s+='<div class="row '+(on?'read':'')+'"><b>'+date(j)+' ('+labels[(j+start)%7]+')</b><div class="refs">'+all[j].r.map(t=>'<span>'+t.replace(/(\D)(\d)/,'$1 $2')+'</span>').join('')+'</div><button aria-label="'+date(j)+' 읽음" aria-pressed="'+on+'" data-check="'+j+'" class="'+(on?'done':'')+'">'+(on?'✓ 읽음':'읽음 체크')+'</button></div>'}
 $('detail').innerHTML=s+'<div style="margin-top:20px">'+cal(anchor,a)+'</div>'}
 $('months').innerHTML=data.map((_,i)=>'<button data-month="'+(i+1)+'">'+(i+1)+'월</button>').join('');
