@@ -1,5 +1,7 @@
-const CACHE = "saebit-news-and-bulletin-v6";
+const CACHE = "saebit-resources-v7";
 const ASSETS = [
+  "./resources/",
+  "./resources/family-prayers/",
   "./assets/habakkuk-banner.webp",
   "./assets/habakkuk-brush.ttf",
   "./assets/saebit-main-banner.webp",
