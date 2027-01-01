@@ -1,7 +1,8 @@
-const CACHE = "saebit-electronic-bulletin-v3";
+const CACHE = "saebit-electronic-bulletin-v4";
 const ASSETS = [
   "./assets/electronic-bulletin.css",
   "./assets/saebit-logo-mobile.jpg",
+  "./assets/bulletin-2026-12-27-thumb.webp",
   "./dates/new-year-prayer.ics",
   "./assets/church-home.css",
   "./assets/church-home.js",
