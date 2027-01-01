@@ -9,3 +9,9 @@ img{max-width:100%;height:auto;margin:8px 0 18px}
 table{width:100%;border-collapse:collapse;overflow-wrap:anywhere}
 td,th{padding:6px;border-bottom:1px solid #deddd3;text-align:left}
 @media(max-width:600px){main section,.hero{padding:14px}table{font-size:.93rem}}
+
+@media(max-width:640px){
+  .service-order{font-size:1.18rem}
+  details summary{font-size:1.11rem;line-height:1.5}
+  details dt,.service-order dt{font-size:1em}
+}

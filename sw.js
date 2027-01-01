@@ -1,5 +1,7 @@
-const CACHE = "saebit-electronic-bulletin-v5";
+const CACHE = "saebit-news-and-bulletin-v6";
 const ASSETS = [
+  "./assets/habakkuk-banner.webp",
+  "./assets/habakkuk-brush.ttf",
   "./assets/saebit-main-banner.webp",
   "./assets/electronic-bulletin.css",
   "./assets/saebit-logo-mobile.jpg",
@@ -88,7 +90,9 @@ self.addEventListener("activate", (event) => {
   );
 });
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
+  const url = new URL(event.request.url);
+  if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
+  if (url.pathname.includes("/news/2027/media/") || event.request.headers.has("range")) return;
   event.respondWith(
     fetch(event.request)
       .then((response) => {
