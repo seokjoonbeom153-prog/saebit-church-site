@@ -1,5 +1,11 @@
 const frame = document.querySelector("#gallery-frame");
-const message = document.querySelector("#gallery-message");
+const albumSelect = document.querySelector("#album-select");
+const albumTitle = document.querySelector("#album-title");
+const upload = document.querySelector("#album-upload");
+const mediaApi = "https://api.github.com/repos/seokjoonbeom153-prog/saebit-church-site/contents/news/2027/media";
+const uploadRoot = upload.href;
+let requestNumber = 0;
+let activeFolder = "";
 const controls = document.querySelector("#gallery-controls");
 const previous = document.querySelector("#gallery-prev");
 const next = document.querySelector("#gallery-next");
@@ -28,7 +34,7 @@ function showSlide(index) {
     link.textContent = "원본 파일 열기";
     frame.replaceChildren(link);
   });
-  element.src = "media/" + encodeURIComponent(name);
+  element.src = "media/" + encodeURIComponent(activeFolder) + "/" + encodeURIComponent(name);
   frame.replaceChildren(element);
   count.textContent = (current + 1) + " / " + slides.length;
 }
@@ -36,22 +42,59 @@ function showSlide(index) {
 previous.addEventListener("click", () => showSlide(current - 1));
 next.addEventListener("click", () => showSlide(current + 1));
 
+function showStatus(text) {
+  const message = document.createElement("p");
+  message.setAttribute("role", "status");
+  message.textContent = text;
+  frame.replaceChildren(message);
+}
+
+async function readDirectory(url) {
+  const response = await fetch(url + "?ref=main");
+  if (!response.ok) throw new Error("목록을 불러오지 못했습니다.");
+  return response.json();
+}
+
 async function loadGallery() {
+  const request = ++requestNumber;
+  activeFolder = albumSelect.value;
+  const path = encodeURIComponent(activeFolder);
+  albumTitle.textContent = activeFolder;
+  upload.href = uploadRoot + "/" + path;
+  controls.hidden = true;
+  showStatus("사진과 동영상을 불러오는 중입니다.");
   try {
-    const response = await fetch("https://api.github.com/repos/seokjoonbeom153-prog/saebit-church-site/contents/news/2027/media?ref=main");
-    if (!response.ok) throw new Error("목록을 불러오지 못했습니다.");
-    const files = await response.json();
+    const files = await readDirectory(mediaApi + "/" + path);
+    if (request !== requestNumber) return;
     slides = files.filter(({ type, name }) =>
       type === "file" && (photos.test(name) || videos.test(name))
-    ).sort((a, b) => b.name.localeCompare(a.name, "ko", { numeric: true }));
+    ).sort((a, b) => a.name.localeCompare(b.name, "ko", { numeric: true }));
     if (!slides.length) {
-      message.textContent = "등록된 사진과 동영상이 없습니다.";
+      showStatus("이 행사에 등록된 사진과 동영상이 없습니다.");
       return;
     }
-    if (slides.length > 1) controls.hidden = false;
+    controls.hidden = slides.length < 2;
     showSlide(0);
   } catch {
-    message.textContent = "사진과 동영상을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+    if (request === requestNumber) showStatus("사진과 동영상을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.");
   }
 }
+
+async function loadAlbums() {
+  try {
+    const entries = await readDirectory(mediaApi);
+    for (const { type, name } of entries) {
+      if (type !== "dir" || Array.from(albumSelect.options).some(option => option.value === name)) continue;
+      const option = document.createElement("option");
+      option.value = name;
+      option.textContent = name;
+      albumSelect.append(option);
+    }
+  } catch {
+    // The current album remains available if the directory list cannot be refreshed.
+  }
+}
+
+albumSelect.addEventListener("change", loadGallery);
 loadGallery();
+loadAlbums();

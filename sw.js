@@ -1,4 +1,4 @@
-const CACHE = "saebit-resources-v7";
+const CACHE = "saebit-event-albums-v8";
 const ASSETS = [
   "./resources/",
   "./resources/family-prayers/",
