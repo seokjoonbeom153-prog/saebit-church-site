@@ -1,335 +1,96 @@
 <!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#16324F" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="새빛교회" />
-    <title>기독교대한감리회 새빛교회</title>
-    <meta
-      name="description"
-      content="기독교대한감리회 새빛교회 홈페이지 및 주보·성경통독 게시판"
-    />
-    <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="icon" href="app-icon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="wrap nav">
-        <a class="brand" href="#home" aria-label="새빛교회 홈"
-          ><span class="brand-mark">✝</span
-          ><span
-            ><strong>새빛교회</strong><small>기독교대한감리회</small></span
-          ></a
-        ><button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false">
-          ☰
-        </button>
-        <nav class="menu">
-          <a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#news">교회 소식</a
-          ><a href="bulletins/index.html">주보</a
-          ><a href="bible-reading/index.html">성경통독</a
-          ><a href="family-prayers/index.html">가정기도문</a
-          ><a href="sermons/index.html">설교</a
-          ><a href="#location">오시는 길</a>
-        </nav>
-      </div>
-    </header>
-    <main id="home">
-      <section class="hero">
-        <div class="wrap hero-inner">
-          <p class="eyebrow">기독교대한감리회 새빛교회</p>
-          <h1>세상에 새빛을 비추는 교회</h1>
-          <p>
-            새빛교회를 방문해 주신 여러분을 환영합니다.<br />말씀 안에서 새 힘을
-            얻고 믿음의 길을 함께 걷습니다.
-          </p>
-        </div>
-      </section>
-      <section class="mobile-quick wrap" aria-label="빠른 메뉴">
-        <a href="bulletins/index.html"><span>📰</span><strong>주보</strong></a
-        ><a href="bible-reading/index.html"
-          ><span>📖</span><strong>성경통독</strong></a
-        ><a href="#worship"><span>⛪</span><strong>예배안내</strong></a
-        ><a href="#location"><span>📍</span><strong>오시는 길</strong></a>
-      </section>
-      <section id="about" class="section">
-        <div class="wrap">
-          <p class="section-kicker">ABOUT US</p>
-          <h2>말씀의 빛을 따라 함께 걷습니다</h2>
-          <p class="lead">
-            새빛교회는 예수 그리스도의 복음을 중심에 두고 예배하는
-            기독교대한감리회 소속 교회입니다. 처음 오시는 분도 편안하게 예배드릴
-            수 있습니다.
-          </p>
-          <blockquote>
-            “너희는 세상의 빛이라” <span>마태복음 5장 14절</span>
-          </blockquote>
-        </div>
-      </section>
-      <section id="worship" class="section alt">
-        <div class="wrap">
-          <p class="section-kicker">WORSHIP</p>
-          <h2>예배 안내</h2><p class="lead">12월 20일은 대림절 넷째 주일입니다. 오후 1시 30분에는 성경통독 학교로 모입니다.</p>
-          <div class="worship-grid">
-            <article>
-              <strong>주일 낮 예배</strong><span>오전 11:00</span>
-            </article>
-            <article>
-              <strong>주일 오후 예배</strong><span>오후 1:30</span>
-            </article>
-            <article><strong>수요예배</strong><span>저녁 7:30</span></article>
-            <article><strong>금요기도회</strong><span>저녁 8:00</span></article>
-            <article>
-              <strong>새벽기도회</strong><span>새벽 5:00</span
-              ><small>화–금, 주일</small>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section id="news" class="section alt">
-        <div class="wrap">
-          <h2>교회 소식</h2>
-          <div class="simple-card">
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px"><article><h3>성탄감사예배</h3><p>12월 25일(금) 오전 11시</p><a href="assets/20261220-christmas.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-christmas.webp" alt="성탄감사예배 포스터 크게 보기"></a></article><article><h3>송구영신예배</h3><p>12월 31일(목) 오후 10시</p><a href="assets/20261220-watchnight.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-watchnight.webp" alt="송구영신예배 포스터 크게 보기"></a></article><article><h3>신년 축복 새벽기도회</h3><p>2027년 1월 3일(주일)–5일(화)</p><a href="assets/20261220-newyear.webp"><img style="width:100%;height:auto" loading="lazy" src="assets/20261220-newyear.webp" alt="신년 축복 새벽기도회 포스터 크게 보기"></a></article></div><p>당회 및 구역회 · 12월 27일(주일) 낮 예배 후</p>
-          </div>
-        </div>
-      </section>
-      <section id="bulletin" class="section bulletin-section">
-        <div class="wrap">
-          <p class="section-kicker">WEEKLY BULLETIN</p>
-          <h2>주보</h2>
-          <p class="lead compact">
-            매주 새로운 주보와 교회 소식을 확인하실 수 있습니다.
-          </p>
-          <article class="latest-card" style="background:#153e34;color:white;margin-bottom:18px">
-            <div>
-              <span class="badge">성탄감사예배</span>
-              <h3>성탄감사예배 전자주보</h3>
-              <p>2026년 12월 25일(금) 오전 11시</p>
-              <p>말씀: 듣고 보고 만지는 예수 · 요한일서 1장 1–10절</p>
-            </div>
-            <a
-              class="btn"
-              style="background: #fff; color: #16324f"
-              href="bulletins/2026-12-25.html"
-              >주보 보기</a
-            >
-          </article>
-<article class="latest-card">
-            <div>
-              <span class="badge">주일 주보</span>
-              <h3>2026년 12월 20일 주보</h3>
-              <p>2026년 12월 20일 주일</p>
-              <p>말씀: 예수 그리스도의 계보라 · 마태복음 1장 1–17절</p>
-            </div>
-            <a
-              class="btn"
-              style="background: #fff; color: #16324f"
-              href="bulletins/2026-12-20.html"
-              >주보 보기</a
-            >
-          </article>
-        </div>
-      </section>
-      <section id="bible-reading" class="section alt">
-        <div class="wrap">
-          <p class="section-kicker">BIBLE READING</p>
-          <h2>성경통독</h2>
-<a style="display:block;background:#105c54;color:white;padding:20px 22px;margin:16px 0;border-radius:16px;text-decoration:none;line-height:1.65;word-break:keep-all" href="bible-reading/2027/index.html"><strong style="color:white;font-size:21px">2027년 성경통독</strong><br>맥체인 성경읽기표 · 월별 달력과 주간 체크표<br><span style="color:#d3eee3;font-size:15px">읽음 기록 및 인쇄용 자료 보기 →</span></a>
-          <p class="lead">
-            매주 통독 범위와 핵심 주제, 장별 통독 포인트, 묵상 질문을 모바일에서
-            편하게 확인하세요.
-          </p>
-          <div class="simple-card">
-            <strong>신약 20주차 · 히브리서 1–13장 · 야고보서 1–2장</strong>
-            <p>믿음으로 걷고 말씀을 행하는 삶</p>
-            <a class="btn primary" href="bible-reading/new-testament-week20.html"
-              >20주차 통독자료 보기</a
-            ><a class="btn secondary-mobile" href="bible-reading/index.html"
-              >성경통독 게시판 전체보기</a
-            >
-          </div>
-        </div>
-      </section>
-      <section id="family-prayers" class="section">
-        <div class="wrap">
-          <p class="section-kicker">FAMILY PRAYER</p>
-          <h2>가정기도문</h2>
-          <p class="lead">
-            가정을 말씀과 기도로 세우는 데 사용할 수 있는 기도문 자료입니다.
-          </p>
-          <div class="simple-card">
-            <strong>가정을 위한 기도문</strong>
-            <p>
-              주님을 가정의 주인으로 모시고 가족의 믿음과 사랑, 평안을 위해 함께
-              기도합니다.
-            </p>
-            <a class="btn primary" href="family-prayers/index.html"
-              >가정기도문 게시판 보기</a
-            >
-          </div>
-        </div>
-      </section>
-      <section id="sermon" class="section">
-        <div class="wrap">
-          <p class="section-kicker">SERMON</p>
-          <h2>설교</h2>
-          <p class="lead">예배 가운데 선포된 말씀을 영상으로 다시 만납니다.</p>
-          <div class="sermon-grid">
-            <article class="sermon-card">
-              <div class="sermon-body">
-                <time datetime="2026-12-20">2026년 12월 20일 주일 낮 예배</time>
-                <h3>예수 그리스도의 계보라</h3>
-                <p>마태복음 1장 1–17절</p>
-                <a class="sermon-link" href="bulletins/2026-12-20.html#small-group">주보와 목장예배 나눔 보기</a>
-              </div>
-            </article>
-            <article class="sermon-card">
-              <a
-                class="sermon-thumb"
-                href="https://www.youtube.com/watch?v=Gj_Q53QnI3E"
-                target="_blank"
-                rel="noopener"
-                aria-label="261129 주일 낮 예배 영상 보기"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/Gj_Q53QnI3E/hqdefault.jpg"
-                  alt="261129 주일 낮 예배 유튜브 썸네일"
-                />
-                <span class="play-icon" aria-hidden="true">▶</span>
-              </a>
-              <div class="sermon-body">
-                <time datetime="2026-11-29">2026년 11월 29일 주일 낮 예배</time>
-                <h3><a href="https://youtu.be/Gj_Q53QnI3E" target="_blank" rel="noopener">지금은 잠에서 깨어날 때 입니다</a></h3>
-                <p>로마서 13장 11–14절</p>
-                <a
-                  class="sermon-link"
-                  href="https://www.youtube.com/watch?v=Gj_Q53QnI3E"
-                  target="_blank"
-                  rel="noopener"
-                  >영상 설교 보기 →</a
-                >
-              </div>
-            </article>
-            <article class="sermon-card">
-              <a
-                class="sermon-thumb"
-                href="https://www.youtube.com/watch?v=U4iMw79bg-A"
-                target="_blank"
-                rel="noopener"
-                aria-label="261122 주일 낮 예배 영상 보기"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/U4iMw79bg-A/hqdefault.jpg"
-                  alt="261122 주일 낮 예배 유튜브 썸네일"
-                />
-                <span class="play-icon" aria-hidden="true">▶</span>
-                
-              </a>
-              <div class="sermon-body">
-                <time datetime="2026-11-22">2026년 11월 22일 주일 낮 예배</time>
-                <h3><a href="https://youtu.be/U4iMw79bg-A" target="_blank" rel="noopener">분명한 복음, 분명한 구원</a></h3>
-                <p>로마서 3장 1–8절</p>
-                <a
-                  class="sermon-link"
-                  href="https://www.youtube.com/watch?v=U4iMw79bg-A"
-                  target="_blank"
-                  rel="noopener"
-                  >영상 설교 보기 →</a
-                >
-              </div>
-            </article>
-            <article class="sermon-card">
-              <a
-                class="sermon-thumb"
-                href="https://www.youtube.com/watch?v=ZUGeyPR8HSk"
-                target="_blank"
-                rel="noopener"
-                aria-label="260920 주일 낮 예배 영상 보기"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/ZUGeyPR8HSk/hqdefault.jpg"
-                  alt="260920 주일 낮 예배 유튜브 썸네일"
-                />
-                <span class="play-icon" aria-hidden="true">▶</span>
-                <span class="video-time">24:43</span>
-              </a>
-              <div class="sermon-body">
-                <time datetime="2026-09-20">2026년 9월 20일 주일 낮 예배</time>
-                <h3>그리스도의 몸을 세우는 사람들</h3>
-                <p>에베소서 4장 11–13절</p>
-                <a
-                  class="sermon-link"
-                  href="https://www.youtube.com/watch?v=ZUGeyPR8HSk"
-                  target="_blank"
-                  rel="noopener"
-                  >영상 설교 보기 →</a
-                >
-              </div>
-            </article>
-          </div>
-          <a class="btn primary sermon-more" href="sermons/index.html"
-            >설교 게시판 전체보기</a
-          >
-        </div>
-      </section>
-      <section id="location" class="section alt">
-        <div class="wrap">
-          <p class="section-kicker">LOCATION</p>
-          <h2>오시는 길</h2>
-          <div class="location-card">
-            <strong>기독교대한감리회 새빛교회</strong>
-            <p>대전광역시 중구 평촌로 112, 2층</p>
-            <a
-              class="btn primary"
-              target="_blank"
-              rel="noopener"
-              href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%ED%8F%89%EC%B4%8C%EB%A1%9C%20112"
-              >네이버 지도에서 보기 ↗</a
-            >
-          </div>
-        </div>
-      </section>
-    </main>
-    <nav class="mobile-bottom-nav" aria-label="모바일 하단 메뉴">
-      <a href="#home"><span>⌂</span><small>홈</small></a
-      ><a href="bulletins/index.html"><span>▤</span><small>주보</small></a
-      ><a href="bible-reading/index.html"><span>▥</span><small>통독</small></a
-      ><a href="#worship"><span>✝</span><small>예배</small></a
-      ><a href="#location"><span>⌖</span><small>오시는 길</small></a>
-    </nav>
-    <footer>
-      <div class="wrap">
-        <strong>기독교대한감리회 새빛교회</strong>
-        <p>대전광역시 중구 평촌로 112, 2층</p>
-        <small>© 새빛교회. All rights reserved.</small>
-      </div>
-    </footer>
-    <script>
-      const b = document.querySelector(".menu-btn"),
-        m = document.querySelector(".menu");
-      b?.addEventListener("click", () => {
-        m.classList.toggle("open");
-        b.setAttribute("aria-expanded", m.classList.contains("open"));
-      });
-      document
-        .querySelectorAll(".menu a")
-        .forEach((a) =>
-          a.addEventListener("click", () => m.classList.remove("open")),
-        );
-      if ("serviceWorker" in navigator) {
-        window.addEventListener("load", () =>
-          navigator.serviceWorker.register("./sw.js").catch(() => {}),
-        );
-      }
-    </script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#efe4f1">
+<meta name="description" content="새빛교회 전자주보, 예배영상, 교회 소식과 예배 안내">
+<title>새빛교회 | 전자주보와 예배 안내</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/saebit-logo.webp" type="image/webp">
+<link rel="stylesheet" href="assets/church-home.css">
+<script src="assets/church-home.js" defer></script>
+</head>
+<body id="home">
+<a class="skip" href="#order">예배 순서로 바로 가기</a>
+<header>
+<div class="wrap header">
+<a class="brand" href="#home"><small>기독교대한감리회</small>새빛교회</a>
+<button class="btn light" type="button" id="share">주보 공유</button>
+</div>
+<nav class="wrap" aria-label="주 메뉴">
+<a href="#order">예배 순서</a><a href="#video">예배영상</a><a href="#news">교회 소식</a><a href="#worship">예배 안내</a><a href="#location">오시는 길</a><a href="bulletins/index.html">주보 게시판</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="date"><time datetime="2026-12-27">2026년 12월 27일</time> · 성탄 후 제1주</p>
+<h1>그리스도의 몸을 세우는 일</h1>
+<p>에베소서 4장 11–16절 · 석준범 목사</p>
+<div class="actions"><a class="btn" href="#order">예배 순서 보기</a><a class="btn light" href="bulletins/2026-12-27.html">주보 원본 보기</a></div>
+<p id="share-status" role="status"></p>
+</div>
+<img src="assets/saebit-logo.webp" width="1080" height="1080" alt="새빛교회 로고. 주의 일을 이 수년 내에 부흥하게 하옵소서">
+</div>
+</section>
+<section id="order" class="wrap">
+<h2>예배 순서</h2>
+<div class="card">
+<button class="btn light" type="button" id="text-size" aria-pressed="false">큰 글씨</button>
+<details open><summary>주일 오전예배 · 오전 11시</summary>
+<ol class="order">
+<li>경배찬양 · 찬송가 10장</li><li>교독문 · 64번</li><li>삼위영가 · 찬송가 2장</li><li>기도 · 공동기도</li><li>성경 · 에베소서 4장 11–16절</li><li>말씀 선포 · 그리스도의 몸을 세우는 일 · 석준범 목사</li><li>결단과 헌신</li><li>우리의 다짐</li><li>축도</li>
+</ol></details>
+<details><summary>주일 오후예배 · 오후 1시 30분</summary><p>가정주일 · 신약 21주차</p></details>
+<details><summary>수요예배 · 저녁 7시 30분</summary><p>하나님의 사람 엘리야 (6) · 열왕기하 4장 1–7절</p></details>
+<details><summary>금요기도회 · 저녁 8시</summary><p>함께 계시는 하나님 십계명 (12) · 출애굽기 20장 17절</p></details>
+<details><summary>새벽기도회 · 새벽 5시</summary><p>시편 강해 · 월요일과 토요일은 모이지 않습니다.</p></details>
+</div>
+</section>
+<section id="video" class="wrap">
+<h2>예배영상</h2>
+<div class="card">
+<h3>새빛교회 유튜브</h3>
+<p>새빛교회 채널에서 예배영상을 시청하실 수 있습니다.</p>
+<div class="actions"><a class="btn" href="https://www.youtube.com/@new_star_church/videos">유튜브에서 예배영상 보기</a><a class="btn light" href="sermons/index.html">지난 설교 게시판</a></div>
+</div>
+</section>
+<section id="news" class="wrap">
+<h2>교회 소식</h2>
+<div class="grid">
+<article class="card event">
+<h3>신년 축복 새벽기도회</h3>
+<time datetime="2027-01-03">2027년 1월 3일(주일)–5일(화)</time>
+<a class="btn light" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%EC%83%88%EB%B9%9B%EA%B5%90%ED%9A%8C%20%EC%8B%A0%EB%85%84%20%EC%B6%95%EB%B3%B5%20%EC%83%88%EB%B2%BD%EA%B8%B0%EB%8F%84%ED%9A%8C&amp;dates=20270103%2F20270106&amp;ctz=Asia%2FSeoul&amp;location=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%ED%8F%89%EC%B4%8C%EB%A1%9C%20112" target="_blank" rel="noopener">구글캘린더에 저장</a>
+</article>
+<article class="card">
+<h3>예배를 섬기는 분들</h3>
+<p>1월 3일 목회기도 · 1월 10일 이다은 집사 · 1월 17일 조금영 집사</p>
+<h3>성경 통독과 153 기도회</h3>
+<p>성경 통독 모임은 매일 온라인으로 진행합니다. 153 기도회는 매일 1분씩, 5가지 기도 제목을 3번 기도합니다.</p>
+<a href="bible-reading/index.html">성경통독 게시판</a>
+</article>
+</div>
+</section>
+<section id="worship" class="wrap">
+<h2>예배 안내</h2>
+<dl class="card service">
+<div><dt>주일 오전예배</dt><dd>오전 11시</dd></div>
+<div><dt>주일 오후예배</dt><dd>오후 1시 30분</dd></div>
+<div><dt>수요예배</dt><dd>오후 7시 30분</dd></div>
+<div><dt>금요기도회</dt><dd>오후 8시</dd></div>
+<div><dt>새벽기도회</dt><dd>새벽 5시 · 월요일, 토요일 제외</dd></div>
+</dl>
+</section>
+<section id="location" class="wrap">
+<h2>오시는 길</h2>
+<div class="card"><p>대전광역시 중구 평촌로 112, 2층<br><a href="tel:01072621307">010-7262-1307</a></p>
+<div class="actions"><a class="btn light" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8C%80%EC%A0%84+%EC%A4%91%EA%B5%AC+%ED%8F%89%EC%B4%8C%EB%A1%9C+112">구글 지도</a><a class="btn light" href="https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%20%EC%A4%91%EA%B5%AC%20%ED%8F%89%EC%B4%8C%EB%A1%9C%20112">네이버 지도</a></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><strong>기독교대한감리회 새빛교회</strong><p>담임목사 석준범</p><div class="actions"><a href="bulletins/index.html">지난 주보</a><a href="family-prayers/index.html">가정기도문</a><a href="#home">맨 위로</a></div></div></footer>
+</body>
 </html>
-
