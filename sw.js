@@ -1,5 +1,8 @@
-const CACHE = "saebit-church-20261227-home";
+const CACHE = "saebit-electronic-bulletin-v3";
 const ASSETS = [
+  "./assets/electronic-bulletin.css",
+  "./assets/saebit-logo-mobile.jpg",
+  "./dates/new-year-prayer.ics",
   "./assets/church-home.css",
   "./assets/church-home.js",
   "./assets/saebit-logo.webp",
@@ -87,14 +90,17 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     fetch(event.request)
       .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE).then((cache) => cache.put(event.request, copy));
+        if (response.ok && response.type === "basic") {
+          const copy = response.clone();
+          caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        }
+        if (response.status === 404) return caches.match(event.request).then((cached) => cached || response);
         return response;
       })
       .catch(() =>
         caches
           .match(event.request)
-          .then((r) => r || caches.match("./index.html")),
+          .then((r) => r || (event.request.mode === "navigate" ? caches.match("./index.html") : Response.error())),
       ),
   );
 });

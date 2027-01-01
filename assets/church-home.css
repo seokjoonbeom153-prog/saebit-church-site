@@ -45,3 +45,19 @@ footer a{color:white}
 .pages figure{margin:0 0 24px}
 .pages figcaption{margin-bottom:8px;font-weight:700}
 @media(max-width:640px){.hero-grid,.grid{grid-template-columns:1fr}.hero img{width:min(65%,230px);justify-self:start;grid-row:1}.service div{flex-wrap:wrap}section{padding:28px 0}}
+
+.news-list{display:grid;gap:12px}
+.news-list ul{padding-left:1.35rem;margin:0}
+.news-list p:last-child,.news-list dl:last-child{margin-bottom:0}
+.service-order{margin:12px 0}
+.service-order div{border-top:1px solid #deddd3;padding:10px 0}
+.service-order dt{font-weight:750;color:#922e32}
+.service-order dd{margin:3px 0 0}
+#order .card{background:#f6f3ec;color:#153e34}
+#order details{background:white;padding:10px 15px;margin-top:8px;border:1px solid #deddd3;border-radius:8px}
+.large-type .service-order{font-size:1.2rem}
+.hero img{max-width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+
+.hero-logo{display:block;justify-self:end;width:min(100%,360px)}
+.hero-logo img{width:100%}
+@media(max-width:640px){.hero-logo{width:min(65%,230px);justify-self:start;grid-row:1}}
