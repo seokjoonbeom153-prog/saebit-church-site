@@ -7,10 +7,10 @@ textSize.addEventListener("click", () => {
 
 document.querySelector("#share").addEventListener("click", async () => {
   const status = document.querySelector("#share-status");
-  const url = new URL("bulletins/2026-12-27.html", location.href).href;
+  const url = document.querySelector("#bulletin a.btn").href;
   try {
     if (navigator.share) {
-      await navigator.share({ title: "새빛교회 12월 27일 주보", url });
+      await navigator.share({ title: "새빛교회 " + document.querySelector("#bulletin time").textContent + " 주보", url });
     } else {
       await navigator.clipboard.writeText(url);
       status.textContent = "주보 링크를 복사했습니다.";

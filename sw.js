@@ -1,4 +1,4 @@
-const CACHE = "saebit-event-albums-v8";
+const CACHE = "saebit-20270103-v9";
 const ASSETS = [
   "./resources/",
   "./resources/family-prayers/",
@@ -14,6 +14,9 @@ const ASSETS = [
   "./assets/saebit-logo.webp",
   "./assets/bulletin-2026-12-27-p1.webp",
   "./assets/bulletin-2026-12-27-p2.webp",
+  "./bulletins/2027-01-03.html",
+  "./assets/bulletin-2027-01-03-p1.jpg",
+  "./assets/bulletin-2027-01-03-p2.jpg",
   "./bulletins/2026-12-27.html",
   "./bulletins/2026-12-20.html",
   "./bible-reading/new-testament-week20.html",
